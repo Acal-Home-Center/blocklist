@@ -1,4 +1,7 @@
 # Lista de IP notificados pela a NETWORK e LUMU com suspeita de Malware
+#IP ADICIONADOS RECENTES
+185.12.59.118/32
+82.115.8.5/32
 
 #BLOCO A 
 104.131.163.161/32
